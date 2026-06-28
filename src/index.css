@@ -1,0 +1,315 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom scrollbars and styling elements */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.6);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}
+
+/* Glassmorphism utility classes */
+.glass-panel {
+  backdrop-filter: blur(16px);
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card {
+  backdrop-filter: blur(12px);
+  background: rgba(30, 41, 59, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glow-btn-cyan {
+  box-shadow: 0 0 15px rgba(6, 182, 212, 0.2);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.glow-btn-cyan:hover {
+  box-shadow: 0 0 25px rgba(6, 182, 212, 0.45);
+}
+
+.glow-amber {
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
+}
+
+.glow-red {
+  box-shadow: 0 0 25px rgba(239, 68, 68, 0.4);
+}
+
+/* 3D tilt effects */
+.tilt-card-container {
+  perspective: 1000px;
+}
+.tilt-card {
+  transform-style: preserve-3d;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.tilt-card:hover {
+  transform: translateY(-4px) rotateX(2deg) rotateY(1deg);
+}
+
+.outline-text {
+  -webkit-text-stroke: 1.5px rgba(245, 158, 11, 0.6);
+  color: transparent !important;
+}
+
+.outline-text-red {
+  -webkit-text-stroke: 1.5px rgba(239, 68, 68, 0.6);
+  color: transparent !important;
+}
+
+.outline-text-white {
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.15);
+  color: transparent !important;
+}
+
+/* Premium Styling Elements */
+.premium-bg {
+  background: radial-gradient(circle at top left, rgba(245, 158, 11, 0.08), transparent 45%),
+              radial-gradient(circle at bottom right, rgba(99, 102, 241, 0.08), transparent 45%),
+              #030712;
+}
+
+.premium-card {
+  background: linear-gradient(135deg, rgba(17, 24, 39, 0.6) 0%, rgba(3, 7, 18, 0.85) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.6),
+              inset 0 1px 1px 0 rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(20px);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* 3D Button styles */
+.btn-3d-primary {
+  position: relative;
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: #030712;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  box-shadow: 0 4px 0 #b45309,
+              0 6px 12px rgba(245, 158, 11, 0.2),
+              inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  transition: all 0.1s ease-out;
+  transform: translateY(-2px);
+}
+
+.btn-3d-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 0 #b45309,
+              0 8px 16px rgba(245, 158, 11, 0.35),
+              inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  background: linear-gradient(135deg, #fbbf24 0%, #d97706 100%);
+}
+
+.btn-3d-primary:active {
+  transform: translateY(2px);
+  box-shadow: 0 0px 0 #b45309,
+              0 2px 4px rgba(0, 0, 0, 0.4),
+              inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.btn-3d-secondary {
+  position: relative;
+  background: linear-gradient(135deg, rgba(31, 41, 55, 0.8) 0%, rgba(17, 24, 39, 0.9) 100%);
+  color: #f3f4f6;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  box-shadow: 0 4px 0 #111827,
+              0 6px 12px rgba(0, 0, 0, 0.3);
+  transition: all 0.1s ease-out;
+  transform: translateY(-2px);
+}
+
+.btn-3d-secondary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 0 #111827,
+              0 8px 16px rgba(0, 0, 0, 0.45);
+  border-color: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+}
+
+.btn-3d-secondary:active {
+  transform: translateY(2px);
+  box-shadow: 0 0px 0 #111827,
+              0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Red / Alert variant */
+.btn-3d-danger {
+  position: relative;
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: #ffffff;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  box-shadow: 0 4px 0 #991b1b,
+              0 6px 12px rgba(239, 68, 68, 0.2),
+              inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  transition: all 0.1s ease-out;
+  transform: translateY(-2px);
+}
+
+.btn-3d-danger:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 0 #991b1b,
+              0 8px 16px rgba(239, 68, 68, 0.35),
+              inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  background: linear-gradient(135deg, #f87171 0%, #dc2626 100%);
+}
+
+.btn-3d-danger:active {
+  transform: translateY(2px);
+  box-shadow: 0 0px 0 #991b1b,
+              0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* Cyan variant */
+.btn-3d-cyan {
+  position: relative;
+  background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+  color: #030712;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  box-shadow: 0 4px 0 #0f766e,
+              0 6px 12px rgba(6, 182, 212, 0.2),
+              inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  transition: all 0.1s ease-out;
+  transform: translateY(-2px);
+}
+
+.btn-3d-cyan:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 0 #0f766e,
+              0 8px 16px rgba(6, 182, 212, 0.35),
+              inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  background: linear-gradient(135deg, #22d3ee 0%, #0891b2 100%);
+}
+
+.btn-3d-cyan:active {
+  transform: translateY(2px);
+  box-shadow: 0 0px 0 #0f766e,
+              0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* HUD styles */
+.hud-border-cyan {
+  box-shadow: 0 0 15px rgba(6, 182, 212, 0.15),
+              inset 0 0 15px rgba(6, 182, 212, 0.05);
+}
+
+.hud-border-amber {
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.15),
+              inset 0 0 15px rgba(245, 158, 11, 0.05);
+}
+
+.hud-border-red {
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.2),
+              inset 0 0 20px rgba(239, 68, 68, 0.08);
+}
+
+.hud-scanline {
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%, 
+    rgba(0, 0, 0, 0.25) 50%
+  );
+  background-size: 100% 4px;
+}
+
+@keyframes hud-pulse {
+  0%, 100% { opacity: 0.8; }
+  50% { opacity: 0.4; }
+}
+
+.animate-hud-pulse {
+  animation: hud-pulse 2s infinite ease-in-out;
+}
+
+/* Custom range inputs */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  background: rgba(17, 24, 39, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  height: 6px;
+  border-radius: 9999px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-top: -5px;
+  background: linear-gradient(135deg, #fbbf24 0%, #d97706 100%);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  height: 16px;
+  width: 16px;
+  border-radius: 9999px;
+  box-shadow: 0 0 8px rgba(245, 158, 11, 0.4);
+  transition: transform 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.25);
+  box-shadow: 0 0 14px rgba(245, 158, 11, 0.65);
+}
+
+input[type="range"]::-webkit-slider-thumb:active {
+  transform: scale(0.95);
+}
+
+/* Firefox support */
+input[type="range"]::-moz-range-track {
+  background: rgba(17, 24, 39, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  height: 6px;
+  border-radius: 9999px;
+}
+
+input[type="range"]::-moz-range-thumb {
+  background: linear-gradient(135deg, #fbbf24 0%, #d97706 100%);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  height: 16px;
+  width: 16px;
+  border-radius: 9999px;
+  box-shadow: 0 0 8px rgba(245, 158, 11, 0.4);
+  transition: transform 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+input[type="range"]::-moz-range-thumb:hover {
+  transform: scale(1.25);
+}
+
+
+
+

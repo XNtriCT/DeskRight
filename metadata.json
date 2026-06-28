@@ -1,0 +1,8 @@
+{
+  "name": "DeskRight",
+  "description": "An elegant, futuristic real-time posture tracking and correction app utilizing MediaPipe Pose estimation to monitor your spine and alert you with adaptive severity-based overlays.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
